@@ -11,7 +11,7 @@
       <li>[[.solveArcStatic()|.solveArcStatic()]]</li>
       <li>[[.solveArcMoving()|.solveArcMoving()]]</li>
       <li>[[.solveLateralStatic()|.solveLateralStatic()]]</li>
-      <li>[[solveLateralMoving()|solveLateralMoving()]]</li>
+      <li>[[.solveLateralMoving()|.solveLateralMoving()]]</li>
     </ul>
 </li>
 </ul>
