@@ -1,7 +1,7 @@
 <ul>
-  <li>Top level page
+  <li>WASM API
     <ul>
-      <li>Sub-page</li>
+      <li>[[.solveArcStatic()|.solveArcStatic()]]</li>
       <li>Sub-page two</li>
     </ul>
 </li>
