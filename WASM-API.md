@@ -58,9 +58,7 @@ All input and output values in buffers are of `64 bit float`. If you use Javascr
 ## Methods
 
 
-### `.getOutputBufferPtr(): Float64Array`
-- Public
-- Returns a pointer to the internal output buffer
+
 ### `.SolveQuadric(index1: u8 = 0, index2: u8 = 1): u8`
 - Private
 - Exposed mainly for tests. Normally you don't need to use it directly.
