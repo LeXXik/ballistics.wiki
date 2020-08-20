@@ -54,11 +54,7 @@ The zero indexes of input and output buffers below are assumed starting from `IN
 ```
 All input and output values in buffers are of `64 bit float`. If you use Javascript, then it is a default type for `Number`, so you don't need to do any special type conversions.
 
-## Constants
-### `INPUT_BUFFER_OFFSET: u8`
-### `OUTPUT_BUFFER_OFFSET: u8`
-- Public
-- Exposes constants of index offsets for input and output buffers
+
 ## Methods
 
 ### `.getInputBufferPtr(): Float64Array`
