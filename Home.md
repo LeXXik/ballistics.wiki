@@ -7,7 +7,7 @@ The core is a low level WASM binary, compiled from AssemblyScript. It accepts ra
 Then a higher level implementations abstract away this low level communication, and integrate into their platform specific environment. The project includes a Playcanvas implementation in the `impl` folder.
 
 ## Which API do I need?
-- [Low level WASM API](WASM API) - if you want to create your own implementation
-- [High level Playcanvas implementation](Playcanvas API) - if you want to use the library with Playcanvas
+- [[Low level WASM API|WASM API]] - if you want to create your own implementation
+- [[High level Playcanvas implementation|Playcanvas API]] - if you want to use the library with Playcanvas
 
 
