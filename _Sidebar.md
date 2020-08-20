@@ -9,16 +9,9 @@
       <li>[[.SolveQuartic()|.SolveQuartic()]]</li>
       <li>[[.range()|.range()]]</li>
       <li>[[.solveArcStatic()|.solveArcStatic()]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[.solveArcStatic()|.solveArcStatic()]]</li>
-      <li>Sub-page two</li>
+      <li>[[.solveArcMoving()|.solveArcMoving()]]</li>
+      <li>[[.solveLateralStatic()|.solveLateralStatic()]]</li>
+      <li>[[solveLateralMoving()|solveLateralMoving()]]</li>
     </ul>
 </li>
 </ul>
