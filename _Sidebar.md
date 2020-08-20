@@ -13,5 +13,16 @@
       <li>[[.solveLateralStatic()|.solveLateralStatic()]]</li>
       <li>[[.solveLateralMoving()|.solveLateralMoving()]]</li>
     </ul>
-</li>
+  </li>
+  <li>[[Playcanvas API|Playcanvas API]]
+    <ul>
+      <li>[[]]</li>
+      <li>[[]]</li>
+      <li>[[]]</li>
+      <li>[[]]</li>
+      <li>[[]]</li>
+      <li>[[]]</li>
+      <li>[[]]</li>
+    </ul>
+  </li>
 </ul>
