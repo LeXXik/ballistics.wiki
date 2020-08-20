@@ -57,9 +57,7 @@ All input and output values in buffers are of `64 bit float`. If you use Javascr
 
 ## Methods
 
-### `.getInputBufferPtr(): Float64Array`
-- Public
-- Returns a pointer to the internal input buffer
+
 ### `.getOutputBufferPtr(): Float64Array`
 - Public
 - Returns a pointer to the internal output buffer
