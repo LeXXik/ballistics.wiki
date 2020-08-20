@@ -53,3 +53,5 @@ The zero indexes of input and output buffers below are assumed starting from `IN
 // etc
 ```
 All input and output values in buffers are of `64 bit float`. If you use Javascript, then it is a default type for `Number`, so you don't need to do any special type conversions.
+
+Use sidebar on the right to navigate through API.
