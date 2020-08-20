@@ -16,13 +16,11 @@
   </li>
   <li>[[Playcanvas API|Playcanvas API]]
     <ul>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
-      <li>[[]]</li>
+      <li>[[.range()|.range() Playcanvas]]</li>
+      <li>[[.solveStatic()|.solveStatic() Playcanvas]]</li>
+      <li>[[.solveMoving()|.solveMoving() Playcanvas]]</li>
+      <li>[[.solveLateralStatic()|.solveLateralStatic() Playcanvas]]</li>
+      <li>[[.solveLateralMoving()|.solveLateralMoving() Playcanvas]]</li>
     </ul>
   </li>
 </ul>
